@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Redirecting — SkyDevLab OSS</title>
+  <meta name="robots" content="noindex, follow" />
+  <script>
+    (function () {
+      var moved = ["Aieo", "BugHunt", "DotNet.AutoNormalize", "github-universe", "GravitySafeCodePaste", "OpenERPBuilderKit", "OpenFlow-ERP", "pr-doctor", "SkyWebFramework.Website", "website-upgrade-detector", "WhyUI"];
+      var path = window.location.pathname || "/";
+      var parts = path.split("/");
+      var first = parts[1] || "";
+      var match = null;
+      for (var i = 0; i < moved.length; i++) {
+        if (moved[i].toLowerCase() === first.toLowerCase()) {
+          match = moved[i];
+          break;
+        }
+      }
+      if (match) {
+        var rest = "/" + parts.slice(2).join("/");
+        var dest = "https://skydevlab-oss.github.io/" + match + rest + window.location.search + window.location.hash;
+        window.location.replace(dest);
+      }
+    })();
+  </script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0b1120; color: #e2e8f0; display: flex; min-height: 100vh; align-items: center; justify-content: center; margin: 0; padding: 1.5rem; text-align: center; }
+    a { color: #38bdf8; }
+    .card { max-width: 520px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Page not found</h1>
+    <p>Open-source projects formerly hosted here have moved to <a href="https://github.com/skydevlab-oss">SkyDevLab OSS</a>.</p>
+    <p><a href="/">View all moved project links</a></p>
+  </div>
+</body>
+</html>

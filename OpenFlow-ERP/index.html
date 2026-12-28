@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Redirecting to OpenFlow-ERP — SkyDevLab OSS</title>
+  <link rel="canonical" href="https://skydevlab-oss.github.io/OpenFlow-ERP/" />
+  <meta http-equiv="refresh" content="0; url=https://skydevlab-oss.github.io/OpenFlow-ERP/" />
+  <meta name="robots" content="index, follow" />
+  <script>
+    (function () {
+      var repo = "OpenFlow-ERP";
+      var prefix = "/" + repo;
+      var path = window.location.pathname || "/";
+      var rest = path.toLowerCase().indexOf(prefix.toLowerCase()) === 0
+        ? path.slice(prefix.length)
+        : "/";
+      if (!rest.startsWith("/")) rest = "/" + rest;
+      var dest = "https://skydevlab-oss.github.io/" + repo + rest + window.location.search + window.location.hash;
+      window.location.replace(dest);
+    })();
+  </script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0b1120; color: #e2e8f0; display: flex; min-height: 100vh; align-items: center; justify-content: center; margin: 0; padding: 1.5rem; text-align: center; }
+    a { color: #38bdf8; }
+    .card { max-width: 520px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>OpenFlow-ERP has moved</h1>
+    <p>This project has moved to the <strong>SkyDevLab OSS</strong> organization.</p>
+    <p>Redirecting to <a href="https://skydevlab-oss.github.io/OpenFlow-ERP/">https://skydevlab-oss.github.io/OpenFlow-ERP/</a>…</p>
+  </div>
+</body>
+</html>
